@@ -15,4 +15,5 @@ Use when you work with worktrees.
 - If the `.worktrees` folder is missing, create it and add it to `.gitignore`.
 - Use the same name for the branch and for the worktree, don't use path separator in the branch name `/`.
 - Switch the current session directory to the worktree folder.
+- If `herdr` skill is available, rename the tab based on the branch name.
 
